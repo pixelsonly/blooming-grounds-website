@@ -1,0 +1,27 @@
+---
+import Layout from "./layout.astro";
+import Footer from "@components/footer.astro";
+import { Image } from "astro:assets";
+import appIcon from "@assets/blooming-grounds-app-icon.png";
+const { frontmatter } = Astro.props;
+---
+
+<Layout title={frontmatter.title}>
+    <nav class="flex min-w-min md p-4">
+        <a href="/" class="flex items-center font-bold">
+            <Image src={appIcon} alt="Blooming Grounds" class="w-12 h-12 rounded-lg drop-shadow" loading="eager" />
+            <p class="px-2">
+                Blooming Grounds
+            </p>
+        </a>
+    </nav>
+    <header class="flex items-center min-h-48 md:min-h-72 min-w-min p-4 bg-black">
+        <h1 class="text-neutral-100 text-3xl font-bold">
+            {frontmatter.headline}
+        </h1>
+    </header>
+    <section class="privacy-page prose prose-lg min-w-min p-4">
+        <slot />
+    </section>
+    <Footer /
+</Layout>

@@ -1,0 +1,33 @@
+---
+import { Image } from "astro:assets";
+import { Icon } from "astro-icon/components";
+import appPreview from "@assets/app-preview-fullsize-light.png";
+import appStoreLight from "@assets/Download_on_the_App_Store_Badge_US-UK_RGB_wht_092917.svg";
+import appStoreDark from "@assets/Download_on_the_App_Store_Badge_US-UK_RGB_blk_092917.svg";
+
+const widths = [450, 800];
+const sizes = "(min-width: 640px) 42vw, 67vw";
+---
+
+<section id="download" class="space-y-24 flex justify-center border-0 border-t-2 border-t-neutral-100 mt-12 pt-24">
+  <div class="grid grid-cols-1 md:grid-cols-2 items-center max-w-screen-lg">
+    <h3 class="sr-only gradient-subheadline font-extrabold tracking-tight text-6xl">
+      Download
+    </h3>
+    <aside class="order-2 md:order-3 flex justify-center">
+      <a href="https://apps.apple.com/us/app/blooming-grounds/id6738151007?itscg=30200&itsct=apps_box_link&mttnsubad=6738151007" title="Download Blooming Grounds on the App Store">
+        <Image src={appStoreLight} alt="Download on the App Store" class="w-60 md:w-72 pb-12" />
+      </a>
+    </aside>
+    <figure class="order-3 md:order-2 flex justify-center md:justify-start">
+      <Image
+        class="h-full w-full object-cover"
+        src={appPreview}
+        widths={widths}
+        sizes={sizes}
+        loading="eager"
+        alt="Blooming Grounds app on iPhone 16 Pro"
+      />
+    </figure>
+  </div>
+</section>

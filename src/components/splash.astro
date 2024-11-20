@@ -1,45 +1,41 @@
 ---
 import { Image } from "astro:assets";
 import { Icon } from "astro-icon/components";
-import astronautImage from "~/assets/astronaut.png";
-import HeroImage from "~/components/hero-image.astro";
-import Starfield from "~/components/starfield.astro";
-import GitHubCorner from "./github-corner.astro";
+import astronautImage from "@assets/astronaut.png";
+import hero from "@assets/blooming-grounds-hero-1284x2223.jpg"
+import HeroImage from "@components/hero-image.astro";
+import Starfield from "@components/starfield.astro";
 
 const widths = [450, 800];
 const sizes = "(min-width: 640px) 42vw, 67vw";
 ---
 
-<section class="relative h-full bg-black">
+<section class="relative h-full overflow-hidden bg-black">
   <Starfield />
-  <GitHubCorner />
-  <div id="splash-bg-fallback" class="absolute inset-0 hidden opacity-40">
-    <HeroImage />
-  </div>
+  <div id="splash-bg-fallback" class="absolute inset-0 hidden opacity-40"></div>
   <div class="relative grid h-full place-items-center sm:grid-cols-2">
     <h2
       class="flex flex-col items-center gap-2 self-end sm:gap-4 sm:self-auto sm:justify-self-end"
     >
-      <Icon name="logomark" class="size-20 text-white md:size-32" />
       <div
         class="gradient-text text-center font-extrabold tracking-tighter text-6xl md:text-8xl"
       >
-        Build fast
-        <br /> websites,
-        <br /> faster.
+        A must-have,
+        <br /> for pour-over
+        <br /> lovers!
       </div>
     </h2>
     <div
-      id="astronaut"
+      id="iphone-16-pro"
       class="w-2/3 max-w-3xl self-start sm:w-10/12 sm:self-auto sm:justify-self-start"
     >
       <Image
         class="h-full w-full object-cover"
-        src={astronautImage}
+        src={hero}
         widths={widths}
         sizes={sizes}
         loading="eager"
-        alt="A floating astronaut in a space suit"
+        alt="Blooming Gounds app running on iPhone 16 Pro in dark mode"
       />
     </div>
   </div>
@@ -60,16 +56,16 @@ const sizes = "(min-width: 640px) 42vw, 67vw";
     }
 
     100% {
-      transform: translate3d(0, 30px, 0);
+      transform: translate3d(0, 16px, 0);
     }
   }
 
-  #astronaut {
-    animation: float linear 2.5s infinite alternate;
+  #iphone-16-pro {
+    animation: float linear 4s infinite alternate;
   }
 
   @media (prefers-reduced-motion: reduce) {
-    #astronaut {
+    #iphone-16-pro {
       @apply animate-none;
     }
 

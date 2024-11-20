@@ -1,0 +1,74 @@
+---
+import "@fontsource-variable/inter";
+import { ViewTransitions } from "astro:transitions";
+
+import "@styles/index.css";
+
+const { generator, site } = Astro;
+const { title } = Astro.props;
+const image = new URL("social.png", site);
+const description = "Blooming Grounds is the ultimate app for pour-over coffee enthusiasts. Keep a personalized list of your favorite coffee beans, complete with roaster details and tasting notes. Use the built-in calculator to determine the perfect water-to-coffee grounds ratio for your ideal brew.";
+---
+
+<!doctype html>
+<html lang="en" class="h-full motion-safe:scroll-smooth" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <link rel="icon" href="/favicon.png" type="image/png" />
+    <meta name="generator" content={generator} />
+
+    <title>{title}</title>
+    <meta name="description" content={description} />
+
+    <!-- social media -->
+    <meta property="og:title" content="Blooming Grounds app for iOS" />
+    <meta property="og:type" content="website" />
+    <meta property="og:description" content={description} />
+    <meta property="og:image" content={image} />
+    <meta property="og:url" content={site} />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- initialize theme -->
+    <script is:inline>
+      const themeSaved = localStorage.getItem("theme");
+
+      if (themeSaved) {
+        document.documentElement.dataset.theme = themeSaved;
+      } else {
+        const prefersDark = window.matchMedia(
+          "(prefers-color-scheme: dark)",
+        ).matches;
+        document.documentElement.dataset.theme = prefersDark ? "dark" : "light";
+      }
+
+      window
+        .matchMedia("(prefers-color-scheme: dark)")
+        .addEventListener("change", (event) => {
+          if (!localStorage.getItem("theme")) {
+            document.documentElement.dataset.theme = event.matches
+              ? "dark"
+              : "light";
+          }
+        });
+    </script>
+    <style is:global>
+      /* Improve Page speed */
+      /* https://css-tricks.com/almanac/properties/c/content-visibility/ */
+      img {
+        content-visibility: auto;
+      }
+      /* Remove arrows from list-style - fix for tailwindcss */
+      details > summary.list-none::-webkit-details-marker,
+      details > summary.list-none::marker {
+        display: none;
+      }
+    </style>
+    <ViewTransitions />
+  </head>
+  <body
+    class="min-w-min h-full overflow-x-hidden bg-default text-default text-base selection:bg-secondary selection:text-white"
+  >
+    <slot />
+  </body>
+</html>

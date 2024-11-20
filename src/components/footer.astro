@@ -1,37 +1,27 @@
 ---
 import { Icon } from "astro-icon/components";
-import HeroImage from "~/components/hero-image.astro";
-import type { FooterLink } from "~/types";
+import type { FooterLink } from "../../src/types";
 
-const links: Array<FooterLink> = [
-  {
-    url: "https://astro.build/",
-    description: "Astro's official website",
-    icon: "mdi:home",
-  },
-  {
-    url: "https://github.com/mhyfritz/astro-landing-page",
-    description: "View source on GitHub",
-    icon: "fa-brands:github-alt",
-  },
-  {
-    url: "https://astro.build/chat",
-    description: "Astro on Discord",
-    icon: "fa-brands:discord",
-  },
-  {
-    url: "https://twitter.com/astrodotbuild",
-    description: "Astro on Twitter",
-    icon: "fa-brands:twitter",
-  },
-];
+// const links: Array<FooterLink> = [
+//   {
+//     url: "https://apps.apple.com/us/app/blooming-grounds/id6738151007",
+//     description: "Blooming Grounds on the App Store",
+//     icon: "mdi:apple",
+//   }
+// ];
 ---
 
-<footer class="relative flex h-64 items-center justify-center">
-  <div class="absolute inset-0 overflow-hidden opacity-40">
-    <HeroImage />
-  </div>
-  <ul class="relative grid grid-cols-2 gap-4 sm:grid-cols-4">
+<footer class="flex h-64 items-center bg-black px-4 md:px-8 py-4">
+  <section class="grid grid-cols-1 md:grid-cols-2">
+    <p class="text-neutral-300 text-xs text-pretty">
+      Made with ❤️ in California.
+      <br />
+      Copyright 2024. Ryan Lindsey. All Rights Reserved.
+      <br />
+      <a class="underline" href="/terms" title="Terms of Use">Terms</a> &amp; <a class="underline" href="/privacy" title="Privacy Policy">Privacy</a>
+    </p>
+  </section>
+  <!-- <ul class="grid grid-cols-2 gap-4 sm:grid-cols-4">
     {
       links.map((link) => (
         <li>
@@ -45,5 +35,5 @@ const links: Array<FooterLink> = [
         </li>
       ))
     }
-  </ul>
+  </ul> -->
 </footer>

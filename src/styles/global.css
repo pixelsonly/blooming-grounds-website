@@ -1,4 +1,3 @@
-/* TODO: consider creating <Button> and <GradientText> components */
 a,
 .btn {
   @apply transition-colors duration-200;
@@ -8,5 +7,25 @@ a,
 
 .gradient-text {
   @apply bg-clip-text text-transparent;
-  @apply bg-gradient-to-br from-indigo-500 via-fuchsia-500 to-pink-500;
+  @apply bg-gradient-to-br from-cyan-200 via-cyan-500 to-cyan-900;
+}
+
+.gradient-headline {
+  @apply bg-clip-text text-transparent;
+  @apply bg-gradient-to-br from-cyan-200 via-cyan-500 to-cyan-900;
+}
+
+.gradient-subheadline {
+  @apply bg-clip-text text-transparent;
+  @apply bg-gradient-to-br from-cyan-300 via-cyan-500 to-cyan-500;
+}
+
+.privacy-page p {
+  margin-bottom: 1rem;
+}
+
+.privacy-page h2 {
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+  font-weight: bold;
 }

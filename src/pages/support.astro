@@ -1,0 +1,43 @@
+---
+import { Icon } from "astro-icon/components";
+import Layout from "@layouts/layout.astro";
+// import Container from "@components/container.astro";
+// import Sectionhead from "@components/sectionhead.astro";
+// import Button from "@components/ui/button.astro";
+import Contactform from "@components/contact-form.astro";
+---
+
+<Layout title="Contact">
+  <div class="grid md:grid-cols-2 gap-10 mx-auto max-w-4xl mt-16">
+    <div>
+      <h2 class="font-medium text-2xl text-gray-800">My Details</h2>
+      <p class="text-md leading-relaxed text-slate-500 mt-3">
+        Feel free to call, email, text, or send a message using this form. I'll get back to you as soon as possible.
+      </p>
+      <p class="text-md leading-relaxed text-slate-500 mt-3">
+        References available upon request.
+      </p>
+      <div class="mt-5">
+        <div class="flex items-center mt-2 space-x-2 text-gray-600">
+          <!-- <Icon class="text-gray-600" name="fluent:location-arrow-20-regular" size="20" /> -->
+          <span>Laguna Niguel, CA</span>
+        </div><div class="flex items-center mt-2 space-x-2 text-gray-600">
+          <!-- <Icon class="text-gray-600" name="fluent:mail-20-regular" size="20" /> -->
+          <a href="mailto:support@ryanlindsey.pro">
+            hello@ryanlindsey.pro
+          </a>
+        </div><div class="flex items-center mt-2 space-x-2 text-gray-600">
+          <!-- <Icon class="text-gray-600" name="fluent:call-20-regular" size="20" /> -->
+          <a href="tel:+1 (657) 464-4329">+1 (657) 464-4329</a>
+        </div>
+        <div class="flex items-center mt-2 space-x-2 text-gray-600">
+          <!-- <Icon class="text-gray-600" name="fluent:chat-multiple-20-regular" size="20" /> -->
+          <a href="https://wa.me/16574644329">WhatsApp</a>
+        </div>
+      </div>
+    </div>
+    <div class="bg-slate-100 p-5 md:p-8 rounded-xl mb-5">
+      <Contactform />
+    </div>
+  </div>
+</Layout>

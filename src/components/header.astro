@@ -1,23 +1,27 @@
 ---
+import { Image } from "astro:assets";
 import { Icon } from "astro-icon/components";
-import ThemeSwitcher from "~/components/theme-switcher.astro";
-import type { NavItem } from "~/types";
+import appIcon from "@assets/blooming-grounds.png";
+// import ThemeSwitcher from "@components/theme-switcher.astro";
+import type { NavItem } from "../../src/types";
 
 const navItems: Array<NavItem> = [
-  { title: "Features", url: "#features" },
-  { title: "Compatibility", url: "#compatibility" },
-  { title: "Showcase", url: "#showcase" },
+  { title: "Features", url: "/#features" },
+  { title: "Download", url: "/#download" },
+  { title: "Support", url: "/#support" },
 ];
 ---
 
 <header
   id="page-header"
-  class="absolute bottom-0 z-20 flex w-full items-center justify-between border-b border-transparent px-8 py-4 text-white"
+  class="absolute bottom-0 z-20 flex w-full items-center justify-between border-b border-transparent px-4 md:px-8 py-4 bg-neutral-950/25 text-neutral-200"
 >
-  <a class="flex items-center gap-3 hover:!text-default" href="#">
-    <h1 class="sr-only">Astro</h1>
-    <Icon name="logomark" class="size-10" />
-    <Icon name="wordmark" class="hidden h-4 sm:block" />
+  <a class="flex items-center gap-3 hover:text-neutral-200" href="/">
+    <h1 class="sr-only">Blooming Grounds</h1>
+     <Image src={appIcon} alt="Blooming Grounds" class="w-16 h-16 md:w-24 md:h-24" loading="eager" />
+     <h1 class="font-bold">
+      Blooming Grounds
+    </h1>
   </a>
   <div>
     <div class="flex items-center gap-6">
@@ -42,7 +46,7 @@ const navItems: Array<NavItem> = [
       >
         <Icon name="mdi:menu" class="size-8" />
       </button>
-      <ThemeSwitcher />
+      <!-- <ThemeSwitcher /> -->
     </div>
     <div id="menu-modal" class="modal hidden" aria-hidden="true">
       <div class="fixed inset-0 bg-default px-8 py-4 text-default">
@@ -57,8 +61,9 @@ const navItems: Array<NavItem> = [
               <Icon name="mdi:close" class="size-8" />
             </button>
           </header>
-          <div class="flex justify-center">
-            <Icon name="logomark" class="size-16" />
+          <div class="flex justify-center border-0 border-b-2 border-b-neutral-100">
+            <!-- <Icon name="logomark" class="size-16" /> -->
+            <Image src={appIcon} alt="Blooming Grounds Icon" class="w-24 h-24 mb-8" loading="eager" />
           </div>
           <nav>
             <ul class="flex flex-col">
@@ -130,7 +135,7 @@ const navItems: Array<NavItem> = [
 <style>
   .fixed-header {
     @apply fixed bottom-auto top-0;
-    @apply border-default bg-default text-default;
+    @apply border-default bg-white/95 text-default;
   }
   .modal.is-open {
     @apply block;
