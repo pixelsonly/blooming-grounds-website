@@ -3,10 +3,10 @@ layout: ../layouts/markdown-layout.astro
 title: "Blooming Grounds - Privacy Policy - 2024"
 headline: "Privacy Policy"
 author: "Ryan Lindsey"
-date: "November 16, 2024"
+date: "December 13, 2024"
 ---
 
-Last updated: November 16, 2024
+Last updated: December 13, 2024
 
 ## Introduction
 
@@ -14,11 +14,11 @@ This Privacy Policy (“Policy”) describes how Ryan Lindsey (“Owner”, “w
 
 ## Data Collection and Use
 
-Blooming Grounds does not collect, store, or transmit any personal data or user information. All information you input, such as your favorite coffee beans, roaster details, and brew ratios, is stored locally on your device. We do not access or share this data with any third parties.
+Blooming Grounds does not collect, store, or transmit any personally indentifiable or user information. All information you input, such as your favorite coffee beans, roaster details, and brew ratios, is stored locally on your device. We do not share this data with any third parties.
 
 ## Third-Party Services
 
-Our app does not integrate with any third-party services or analytics tools that might collect your data.
+We use TelemetryDeck to collect anonymized usage data. This helps us understand how our users are using our app and how we can improve it. TelemetryDeck does not collect any personally identifiable information. You can read more about TelemetryDeck’s privacy policy at https://telemetrydeck.com/privacy.
 
 ## Data Security
 
