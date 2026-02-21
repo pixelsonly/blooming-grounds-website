@@ -1,9 +1,9 @@
 ---
 import { Image } from "astro:assets";
 import { Icon } from "astro-icon/components";
-import astronautImage from "@assets/astronaut.png";
+// import astronautImage from "@assets/astronaut.png";
 import hero from "@assets/blooming-grounds-hero-1284x2223.jpg"
-import HeroImage from "@components/hero-image.astro";
+// import HeroImage from "@components/hero-image.astro";
 import Starfield from "@components/starfield.astro";
 
 const widths = [450, 800];
@@ -14,28 +14,19 @@ const sizes = "(min-width: 640px) 42vw, 67vw";
   <Starfield />
   <div id="splash-bg-fallback" class="absolute inset-0 hidden opacity-40"></div>
   <div class="relative grid h-full place-items-center sm:grid-cols-2">
-    <h2
-      class="flex flex-col items-center gap-2 self-end sm:gap-4 sm:self-auto sm:justify-self-end"
-    >
-      <div
-        class="gradient-text text-center font-extrabold tracking-tighter text-6xl md:text-8xl"
-      >
-        A must-have,
-        <br /> for pour-over
-        <br /> lovers!
+    <h2 class="flex flex-col items-center gap-2 self-end sm:gap-4 sm:self-auto sm:justify-self-end">
+      <div class="gradient-text text-center font-extrabold tracking-tight text-6xl md:text-8xl pb-8 px-4">
+        Meet your smartest brewing companion yet.
       </div>
     </h2>
-    <div
-      id="iphone-16-pro"
-      class="w-2/3 max-w-3xl self-start sm:w-10/12 sm:self-auto sm:justify-self-start"
-    >
+    <div id="iphone-17-pro" class="w-2/3 max-w-3xl self-start sm:w-10/12 sm:self-auto sm:justify-self-start">
       <Image
         class="h-full w-full object-cover"
         src={hero}
         widths={widths}
         sizes={sizes}
         loading="eager"
-        alt="Blooming Gounds app running on iPhone 16 Pro in dark mode"
+        alt="Blooming Gounds app running on iPhone 17 Pro in dark mode"
       />
     </div>
   </div>

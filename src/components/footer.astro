@@ -1,39 +1,15 @@
 ---
-import { Icon } from "astro-icon/components";
-import type { FooterLink } from "../../src/types";
 
-// const links: Array<FooterLink> = [
-//   {
-//     url: "https://apps.apple.com/us/app/blooming-grounds/id6738151007",
-//     description: "Blooming Grounds on the App Store",
-//     icon: "mdi:apple",
-//   }
-// ];
 ---
 
-<footer class="flex h-64 items-center bg-black px-4 md:px-8 py-4">
-  <section class="grid grid-cols-1 md:grid-cols-2">
-    <p class="text-neutral-300 text-xs text-pretty">
+<footer class="h-64 bg-black px-4 md:px-8 py-8">
+  <p class="text-neutral-300 text-xs text-pretty">
       Made with ❤️ in California.
-      <br />
-      Copyright 2024. Ryan Lindsey. All Rights Reserved.
-      <br />
-      <a class="underline" href="/terms" title="Terms of Use">Terms</a> &amp; <a class="underline" href="/privacy" title="Privacy Policy">Privacy</a>
     </p>
-  </section>
-  <!-- <ul class="grid grid-cols-2 gap-4 sm:grid-cols-4">
-    {
-      links.map((link) => (
-        <li>
-          <a
-            class="flex size-16 items-center justify-center rounded-full border-2 border-current p-4"
-            href={link.url}
-          >
-            <span class="sr-only">{link.description}</span>
-            <Icon class="size-full" name={link.icon} />
-          </a>
-        </li>
-      ))
-    }
-  </ul> -->
+    <p class="text-neutral-300 text-xs text-pretty">
+      Copyright © {new Date().getFullYear()} Ryan Lindsey. All rights reserved.
+    </p>
+    <p class="text-neutral-300 text-xs text-pretty">
+      <a class="underline" href="/terms" title="Terms of Use">Terms</a> and <a class="underline" href="/privacy" title="Privacy Policy">Privacy</a>
+    </p>
 </footer>
