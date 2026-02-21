@@ -5,52 +5,37 @@ import type { FeatureItem } from "../../src/types";
 
 const features: Array<FeatureItem> = [
   {
-    title: "Coffee Bean Catalog",
+    title: "Brew Guides Built Around Your Beans",
     description:
-      "A convenient catalog for your favorite coffee beans, roasters, and producers.",
+      "Not all coffee brews the same. Blooming Grounds generates custom brew guides based on your specific beans — so your light Ethiopian and your washed Colombian each get the recipe they deserve.",
     icon: "mdi:book",
   },
   {
-    title: "Tasting Notes",
+    title: "Tasting Notes, Written for You",
     description:
-      "Add tasting notes on each bean for future reference.",
-    icon: "mdi:text",
+      "Finish a brew, describe what you taste, and let Apple Intelligence turn your impressions into a beautifully crafted tasting note. No more staring at a blank notes field — just honest, articulate flavor memories saved to every bean.",
+    icon: "mdi:pen",
   },
   {
-    title: "Pour Over Ratios",
+    title: "Ask Siri, Get Brewing",
     description:
-      "Achieve a consistent pour-over every time with our built-in ratio calculator.",
-    icon: "mdi:calculator-variant",
-  },
-  {
-    title: "Personal Settings",
-    description:
-      "Store your preferred coffee amount and ratio for quick access.",
-    icon: "mdi:cog",
-  },
-  {
-    title: "Data Privacy",
-    description:
-      "We don't store any of your information or share anything with third-parties.",
-    icon: "mdi:lock",
-  },
-  {
-    title: "Apple Exclusive",
-    description:
-      "Blooming Grounds is designed for Apple devices, taking advantage of the latest features and technologies.",
+      "\"Hey Siri, which of my coffees should I use for a pour-over this morning?\" Now that's a question worth asking. Your entire Blooming Grounds collection is integrated with Siri and Spotlight, putting expert suggestions one sentence away.",
     icon: "mdi:apple",
   },
 ];
 ---
 
-<ContentSection title="Features" id="features">
+<ContentSection title="Blooming Grounds" id="features">
   <Fragment slot="lead">
-    Blooming Grounds is the ultimate app for pour-over coffee enthusiasts.
+    Your AI-powered pour-over companion, now with Apple Intelligence.
   </Fragment>
   <p class="text-pretty text-center md:text-left px-4 max-w-screen-lg">
-     Keep a personalized list of your favorite coffee beans, complete with roaster details and tasting notes. Use the built-in calculator to determine the perfect water-to-coffee grounds ratio for your ideal brew.
+     Blooming Grounds now speaks your language — and Siri's. With Apple Intelligence built right in, your coffee collection comes alive across iOS. Ask Siri for a bean recommendation, let AI write your tasting notes, and get a custom brew guide made for your beans, your Chemex, and your morning ritual.
   </p>
-  <ul class="grid max-w-6xl grid-cols-1 md:grid-cols-2 lg:grid-cols-3">
+  <p class="text-pretty text-center md:text-left px-4 max-w-screen-xl">
+    This is pour-over, upgraded.
+  </p>
+  <ul class="grid max-w-6xl grid-cols-1 md:grid-cols-3">
     {
       features.map(({ title, description, icon }) => (
         <li class="flex flex-col items-center gap-2  p-6">
@@ -63,4 +48,15 @@ const features: Array<FeatureItem> = [
       ))
     }
   </ul>
+  <div class="grid max-w-6xl grid-cols-1 md:grid-cols-1">
+    <p class="text-pretty text-center p-6">
+      Blooming Grounds is the pour-over companion built for coffee lovers who obsess over the details — the grind, the bloom, the pour. Now it gets smarter than ever with deep Apple Intelligence integration.
+    </p>
+    <p class="text-pretty text-center p-6">
+      Ask Siri which of your beans would make the best morning pour-over. Let Apple Intelligence write a beautiful tasting note the moment you finish a brew. Get a custom brew guide tailored to your specific beans, your kettle, and your brewer — whether you're reaching for your Chemex or dialing in a new single-origin on a Monday morning.
+    </p>
+    <p class="text-pretty text-center p-6">
+    Your coffee collection lives natively in iOS, so it's always at your fingertips — searchable in Spotlight, accessible through Siri, and ready to inspire your next brew.
+    </p>
+  </div>
 </ContentSection>
